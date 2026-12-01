@@ -1,6 +1,6 @@
 {
   "name": "@remcp/dsh-docsy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Version-aware developer documentation with source links, straight from Docsy in DeepSeek Harness.",
   "keywords": [
     "dsh-plugin",
