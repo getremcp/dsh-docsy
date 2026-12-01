@@ -47,6 +47,10 @@ Nothing is registered twice: if a `docsy` server already exists, for example fro
 - SDK and CLI: <https://github.com/getremcp/docsy>
 - Issues: <https://github.com/getremcp/dsh-docsy/issues>
 
+## Releasing
+
+See [RELEASING.md](RELEASING.md). Releases are published by GitHub Actions with npm trusted publishing and provenance.
+
 ## License
 
 MIT
