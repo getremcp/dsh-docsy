@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Docsy",
-    "description": "按版本检索开发者文档，并返回带原始发布方来源链接的答案。",
+    "description": "按版本阅读开发者文档，并附上原始发布方来源链接。新增五个只读工具：resolve-library-id、list-library-versions、query-docs、search 和 fetch。安装后即可使用，无需账号、API Key 或登录。公共端点限制为每个 IP 每分钟 20 次 MCP 请求，且仅覆盖公共文档库。若已存在 docsy 服务器（例如来自 MCP Connector 市场），本插件保持未启用。",
     "detail": "docs/DETAIL.md"
   }
 }

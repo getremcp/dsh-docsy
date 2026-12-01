@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Docsy",
-    "description": "Resolve versioned developer documentation and return answers with links to the original publisher sources.",
+    "description": "Read version-specific developer documentation with links to the original publisher sources. Adds five read-only tools: resolve-library-id, list-library-versions, query-docs, search, and fetch. Works immediately after install with no account, API key, or sign-in. The public endpoint is limited to 20 MCP requests per minute per IP and serves the public documentation corpus only. Stays inactive when a docsy server already exists, for example from the MCP Connector marketplace.",
     "detail": "docs/DETAIL.md"
   }
 }

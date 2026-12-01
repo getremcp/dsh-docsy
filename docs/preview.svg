@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A documentation page is searched and cited with a source link">
+  <rect x="52" y="46" width="210" height="208" rx="16" fill="none" stroke="#0d9488" stroke-width="4"/>
+  <rect x="76" y="72" width="120" height="12" rx="6" fill="#0d9488" fill-opacity="0.55"/>
+  <rect x="76" y="98" width="162" height="8" rx="4" fill="#0d9488" fill-opacity="0.3"/>
+  <rect x="76" y="118" width="162" height="8" rx="4" fill="#0d9488" fill-opacity="0.3"/>
+  <rect x="76" y="138" width="128" height="8" rx="4" fill="#0d9488" fill-opacity="0.3"/>
+  <rect x="76" y="170" width="162" height="56" rx="8" fill="#0d9488" fill-opacity="0.12" stroke="#0d9488" stroke-width="3"/>
+  <path d="M92 210 l24 -26 l18 20 l16 -14 l26 20" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M262 150 H 352" stroke="#0d9488" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10" stroke-opacity="0.8"/>
+  <path d="M340 138 L 358 150 L 340 162" fill="none" stroke="#0d9488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="410" cy="128" r="34" fill="none" stroke="#0d9488" stroke-width="5"/>
+  <path d="M434 152 L 458 176" stroke="#0d9488" stroke-width="7" stroke-linecap="round"/>
+  <path d="M396 128 h28 m-14 -14 v28" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+  <rect x="392" y="196" width="188" height="58" rx="12" fill="#0d9488" fill-opacity="0.12" stroke="#0d9488" stroke-width="3"/>
+  <path d="M410 224 h96" stroke="#0d9488" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M518 216 l14 8 l-14 8" fill="none" stroke="#0d9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="410" cy="252" r="4" fill="#0d9488"/>
+</svg>
